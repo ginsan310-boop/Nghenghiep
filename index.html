@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cẩm nang 4 Dấu hiệu Nghề nghiệp</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .tab-active { border-bottom: 4px solid #2563eb; color: #2563eb; background: #eff6ff; }
+        .image-placeholder {
+            aspect-ratio: 16/9;
+            background: #f8fafc;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 1rem;
+            overflow: hidden;
+            border: 2px dashed #e2e8f0;
+            position: relative;
+        }
+        .loading-spinner {
+            border: 3px solid #f3f3f3;
+            border-top: 3px solid #3b82f6;
+            border-radius: 50%;
+            width: 24px;
+            height: 24px;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+        .animate-in { animation: fadeIn 0.5s ease-out forwards; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+        
+        .job-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: opacity 0.5s ease;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Hero Section -->
+    <header class="bg-indigo-900 text-white py-16 px-6">
+        <div class="max-w-6xl mx-auto text-center">
+            <h1 class="text-4xl md:text-5xl font-extrabold mb-6 uppercase tracking-tight">4 Dấu Hiệu Cơ Bản Của Nghề Nghiệp</h1>
+            <p class="text-xl text-indigo-100 max-w-3xl mx-auto font-light leading-relaxed">
+                Hiểu rõ bản chất công việc để định hướng tương lai một cách chính xác và bền vững.
+            </p>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 md:px-6 py-12">
+        
+        <!-- Section 1: Theory -->
+        <section class="mb-20">
+            <div class="flex items-center gap-3 mb-10">
+                <div class="w-3 h-10 bg-blue-600 rounded-full"></div>
+                <h2 class="text-3xl font-bold text-slate-800">I. Kiến Thức Cơ Bản</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Doi tuong lao dong -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-xl transition-all duration-300">
+                    <div class="w-14 h-14 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-slate-800">Đối tượng lao động</h3>
+                    <p class="text-slate-600 leading-relaxed">Là những sự vật, hiện tượng mà người lao động tác động vào trong quá trình lao động.</p>
+                </div>
+
+                <!-- Noi dung lao dong -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-xl transition-all duration-300">
+                    <div class="w-14 h-14 bg-orange-100 text-orange-600 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-slate-800">Nội dung lao động</h3>
+                    <p class="text-slate-600 leading-relaxed">Dấu hiệu cơ bản nhất, xác định những công việc phải làm: Làm gì? Làm như thế nào?</p>
+                </div>
+
+                <!-- Cong cu lao dong -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-xl transition-all duration-300">
+                    <div class="w-14 h-14 bg-emerald-100 text-emerald-600 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 4a2 2 0 114 0v1a1 1 0 001 1h3a1 1 0 011 1v3a1 1 0 01-1 1h-1a2 2 0 100 4h1a1 1 0 011 1v3a1 1 0 01-1 1h-3a1 1 0 01-1-1v-1a2 2 0 10-4 0v1a1 1 0 01-1 1H7a1 1 0 01-1-1v-3a1 1 0 00-1-1H4a2 2 0 110-4h1a1 1 0 001-1V7a1 1 0 011-1h3a1 1 0 001-1V4z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-slate-800">Công cụ lao động</h3>
+                    <p class="text-slate-600 leading-relaxed">Là những dụng cụ, phương tiện kĩ thuật được sử dụng trong quá trình lao động.</p>
+                </div>
+
+                <!-- Dieu kien lao dong -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-xl transition-all duration-300">
+                    <div class="w-14 h-14 bg-purple-100 text-purple-600 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-slate-800">Điều kiện lao động</h3>
+                    <p class="text-slate-600 leading-relaxed">Là đặc điểm của môi trường làm việc, nơi diễn ra các hoạt động lao động.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Interactive Examples -->
+        <section id="examples">
+            <div class="flex items-center gap-3 mb-10">
+                <div class="w-3 h-10 bg-indigo-600 rounded-full"></div>
+                <h2 class="text-3xl font-bold text-slate-800">II. Minh Họa Ngành Nghề Chi Tiết</h2>
+            </div>
+
+            <div class="bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden">
+                <!-- Nav Tabs -->
+                <div class="flex flex-wrap bg-slate-50 border-b border-slate-200 overflow-x-auto">
+                    <button onclick="selectJob('doctor')" id="tab-doctor" class="min-w-[120px] flex-1 py-5 px-4 font-bold transition-all border-r border-slate-200 tab-active">Bác Sĩ</button>
+                    <button onclick="selectJob('teacher')" id="tab-teacher" class="min-w-[120px] flex-1 py-5 px-4 font-bold transition-all border-r border-slate-200">Giáo Viên</button>
+                    <button onclick="selectJob('engineer')" id="tab-engineer" class="min-w-[120px] flex-1 py-5 px-4 font-bold transition-all border-r border-slate-200">Kỹ Sư</button>
+                    <button onclick="selectJob('farmer')" id="tab-farmer" class="min-w-[120px] flex-1 py-5 px-4 font-bold transition-all border-r border-slate-200">Nông Dân</button>
+                    <button onclick="selectJob('chef')" id="tab-chef" class="min-w-[120px] flex-1 py-5 px-4 font-bold transition-all border-r border-slate-200">Đầu Bếp</button>
+                    <button onclick="selectJob('architect')" id="tab-architect" class="min-w-[120px] flex-1 py-5 px-4 font-bold transition-all border-r border-slate-200">Kiến Trúc</button>
+                    <button onclick="selectJob('pilot')" id="tab-pilot" class="min-w-[120px] flex-1 py-5 px-4 font-bold transition-all">Phi Công</button>
+                </div>
+
+                <!-- Display Content -->
+                <div id="job-details" class="p-6 md:p-12 animate-in min-h-[600px]">
+                    <!-- Dynamic Content -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-slate-900 text-slate-400 py-12 px-6 mt-20 text-center">
+        <div class="max-w-4xl mx-auto">
+            <p class="mb-4">© 2024 Cổng thông tin Hướng nghiệp. Thông tin mang tính chất giáo dục và tham khảo.</p>
+            <div class="text-xs opacity-60">
+                Sử dụng công nghệ AI Imagen 4.0 để minh họa trực quan.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const apiKey = ""; // API key được xử lý tự động trong môi trường Canvas
+
+        const jobData = {
+            doctor: {
+                title: "Ngành Y - Bác Sĩ",
+                items: [
+                    { label: "Đối tượng", text: "Con người (bệnh nhân) và các tình trạng sức khỏe, bệnh lý.", prompt: "A professional doctor in a white lab coat talking to a patient in a clean modern clinic, warm lighting" },
+                    { label: "Nội dung", text: "Chẩn đoán, kê đơn, phẫu thuật và chăm sóc sức khỏe cộng đồng.", prompt: "A doctor examining an MRI or X-ray scan on a high-tech digital monitor in a hospital" },
+                    { label: "Công cụ", text: "Ống nghe, máy đo huyết áp, máy chụp X-quang, dao mổ, thiết bị y tế.", prompt: "Medical tools like a high-quality stethoscope and a digital blood pressure monitor on a tray" },
+                    { label: "Điều kiện", text: "Bệnh viện, phòng khám; môi trường tiệt trùng, áp lực thời gian cao.", prompt: "Interior view of a modern clean surgical operating room with advanced medical equipment" }
+                ]
+            },
+            teacher: {
+                title: "Ngành Giáo Dục - Giáo Viên",
+                items: [
+                    { label: "Đối tượng", text: "Học sinh, sinh viên và hệ thống tri thức khoa học, đạo đức.", prompt: "A friendly teacher standing in front of a class of diverse young students, academic setting" },
+                    { label: "Nội dung", text: "Giảng dạy, giáo dục, soạn bài giảng và đánh giá năng lực học tập.", prompt: "A teacher writing clearly on a large whiteboard explaining a science lesson" },
+                    { label: "Công cụ", text: "Sách giáo khoa, máy tính, máy chiếu, bảng viết, tài liệu số.", prompt: "Educational supplies: an open textbook, a laptop, and pens on a teacher's desk" },
+                    { label: "Điều kiện", text: "Trường học, lớp học; môi trường sư phạm chuẩn mực, giao tiếp liên tục.", prompt: "A bright and airy modern classroom with students' desks and posters" }
+                ]
+            },
+            engineer: {
+                title: "Công Nghệ - Kỹ Sư Phần Mềm",
+                items: [
+                    { label: "Đối tượng", text: "Dữ liệu, mã nguồn (code) và các hệ thống máy tính phức tạp.", prompt: "Abstract digital visualization of binary code, networking and data streams" },
+                    { label: "Nội dung", text: "Lập trình, thiết kế hệ thống phần mềm và giải quyết các lỗi kỹ thuật.", prompt: "A software developer working with multiple monitors displaying complex code" },
+                    { label: "Công cụ", text: "Máy tính hiệu năng cao, các ngôn ngữ lập trình, Internet.", prompt: "A modern developer desk setup with a mechanical keyboard and dual high-res monitors" },
+                    { label: "Điều kiện", text: "Văn phòng công ty hoặc làm việc từ xa; cường độ tập trung rất cao.", prompt: "A modern open-plan tech office with collaborative zones and coffee bar" }
+                ]
+            },
+            farmer: {
+                title: "Nông Nghiệp Công Nghệ Cao",
+                items: [
+                    { label: "Đối tượng", text: "Cây trồng, vật nuôi và các điều kiện thổ nhưỡng, khí hậu.", prompt: "A vast high-tech indoor farm with rows of green lettuce growing under purple LED lights" },
+                    { label: "Nội dung", text: "Gieo trồng, chăm sóc và điều khiển hệ thống tự động hóa nông nghiệp.", prompt: "A person in professional agricultural gear checking plants with a handheld tablet device" },
+                    { label: "Công cụ", text: "Hệ thống tưới tự động, drone, cảm biến thông minh, nhà màng.", prompt: "A smart agricultural drone flying over a field or a high-tech irrigation controller" },
+                    { label: "Điều kiện", text: "Nhà kính thông minh hoặc trang trại hiện đại; chịu ảnh hưởng thời tiết.", prompt: "Wide shot of a massive modern glass greenhouse during a sunny day" }
+                ]
+            },
+            chef: {
+                title: "Ẩm Thực - Đầu Bếp",
+                items: [
+                    { label: "Đối tượng", text: "Thực phẩm tươi sống, các loại nguyên liệu chế biến và gia vị.", prompt: "High quality photo of fresh ingredients, vegetables, and meats laid out on a professional kitchen counter" },
+                    { label: "Nội dung", text: "Chế biến món ăn, tẩm ướp, nấu nướng và trình bày món ăn nghệ thuật.", prompt: "A professional chef in a white uniform carefully plating an exquisite gourmet dish" },
+                    { label: "Công cụ", text: "Dao thớt chuyên dụng, nồi chảo, lò nướng, thiết bị bếp hiện đại.", prompt: "A set of high-end professional kitchen knives and stainless steel cookware in a kitchen" },
+                    { label: "Điều kiện", text: "Nhà bếp nhiệt độ cao, áp lực thời gian, yêu cầu vệ sinh tuyệt đối.", prompt: "Action shot of a busy professional restaurant kitchen with steam and active cooking" }
+                ]
+            },
+            architect: {
+                title: "Xây Dựng - Kiến Trúc Sư",
+                items: [
+                    { label: "Đối tượng", text: "Không gian kiến trúc, bản vẽ kỹ thuật, mô hình và vật liệu xây dựng.", prompt: "A detailed architectural blueprint and a 3D physical model of a modern building" },
+                    { label: "Nội dung", text: "Thiết kế cấu trúc không gian, vẽ mặt bằng và giám sát thẩm mỹ công trình.", prompt: "An architect working on a large computer screen with complex 3D modeling software" },
+                    { label: "Công cụ", text: "Máy tính CAD, thước đo, bút vẽ kỹ thuật, phần mềm mô phỏng.", prompt: "Architectural drawing tools, rulers, and pencils lying on top of a floor plan" },
+                    { label: "Điều kiện", text: "Văn phòng thiết kế yên tĩnh hoặc hiện trường công trình xây dựng.", prompt: "An architect wearing a hard hat looking at blueprints on a construction site" }
+                ]
+            },
+            pilot: {
+                title: "Hàng Không - Phi Công",
+                items: [
+                    { label: "Đối tượng", text: "Máy bay, hành khách, lộ trình bay và các điều kiện thời tiết.", prompt: "A large commercial airplane on the runway at sunrise, majestic view" },
+                    { label: "Nội dung", text: "Điều khiển máy bay, kiểm tra an toàn bay và liên lạc không lưu.", prompt: "A pilot in uniform sitting in a high-tech cockpit with glowing controls and screens" },
+                    { label: "Công cụ", text: "Buồng lái (cockpit), hệ thống rada, định vị vệ tinh, tai nghe liên lạc.", prompt: "Close up of complex aircraft instrument panel with many buttons and displays" },
+                    { label: "Điều kiện", text: "Buồng lái hẹp, làm việc trên cao, thay đổi múi giờ liên tục.", prompt: "View of the cockpit windows showing clouds and sky from a high altitude" }
+                ]
+            }
+        };
+
+        async function fetchImage(prompt, containerId) {
+            const container = document.getElementById(containerId);
+            container.innerHTML = `<div class="loading-spinner"></div>`;
+
+            async function makeRequest(retries = 0) {
+                try {
+                    const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/imagen-4.0-generate-001:predict?key=${apiKey}`, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({
+                            instances: [{ prompt: prompt }],
+                            parameters: { sampleCount: 1 }
+                        })
+                    });
+
+                    if (!response.ok) throw new Error('API Error');
+
+                    const result = await response.json();
+                    const base64Data = result.predictions?.[0]?.bytesBase64Encoded;
+
+                    if (base64Data) {
+                        container.innerHTML = `<img src="data:image/png;base64,${base64Data}" class="job-img animate-in" alt="Minh họa">`;
+                    } else {
+                        throw new Error('No image data found');
+                    }
+                } catch (error) {
+                    if (retries < 5) {
+                        const delay = Math.pow(2, retries) * 1000;
+                        setTimeout(() => makeRequest(retries + 1), delay);
+                    } else {
+                        container.innerHTML = `<div class="text-xs text-slate-400 p-4 text-center">Tải ảnh thất bại.</div>`;
+                    }
+                }
+            }
+            makeRequest();
+        }
+
+        function selectJob(jobKey) {
+            // Update UI state for tabs
+            document.querySelectorAll('button[id^="tab-"]').forEach(btn => btn.classList.remove('tab-active'));
+            const activeTab = document.getElementById(`tab-${jobKey}`);
+            if (activeTab) activeTab.classList.add('tab-active');
+
+            const job = jobData[jobKey];
+            const container = document.getElementById('job-details');
+            
+            let html = `
+                <div class="mb-10 text-center animate-in">
+                    <h3 class="text-3xl font-extrabold text-slate-800">${job.title}</h3>
+                    <p class="text-slate-500 mt-2">Phân tích chi tiết dựa trên 4 dấu hiệu nghề nghiệp</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+            `;
+
+            job.items.forEach((item, index) => {
+                const imgId = `job-img-${jobKey}-${index}`;
+                html += `
+                    <div class="flex flex-col gap-4 animate-in" style="animation-delay: ${index * 100}ms">
+                        <div class="flex items-center gap-3">
+                            <span class="w-8 h-8 rounded-lg bg-indigo-600 text-white flex items-center justify-center text-sm font-bold shadow-md">${index + 1}</span>
+                            <h4 class="font-bold text-xl text-slate-700">${item.label}</h4>
+                        </div>
+                        <p class="text-slate-600 leading-relaxed min-h-[3.5rem] bg-slate-50 p-4 rounded-xl border border-slate-100">${item.text}</p>
+                        <div id="${imgId}" class="image-placeholder shadow-inner"></div>
+                    </div>
+                `;
+            });
+
+            html += `</div>`;
+            container.innerHTML = html;
+
+            // Trigger AI image fetching for the current selection
+            job.items.forEach((item, index) => {
+                fetchImage(item.prompt, `job-img-${jobKey}-${index}`);
+            });
+        }
+
+        // Khởi tạo hiển thị mặc định
+        window.onload = () => selectJob('doctor');
+    </script>
+</body>
+</html>
